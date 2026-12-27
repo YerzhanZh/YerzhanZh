@@ -4,6 +4,36 @@
 
 I build software and interactive experiences where engineering, design, and practical problem-solving meet. My background combines two years of IT and AI work with a Master’s in Design, Media and Visual Communication from Sapienza University of Rome and a Bachelor’s in Information and Communication Technologies from Astana IT University.
 
+## Featured projects
+
+| Project | What you'll find |
+| --- | --- |
+| [Orb Edu](https://github.com/YerzhanZh/orb-edu) | Academic gamified learning prototype — runnable HTML/CSS/JavaScript PWA, quests, quizzes and simulated battles |
+| [Dispatch API](https://github.com/YerzhanZh/dispatch-api) | Java 21 REST API for logistics orders, OpenAPI and HTTP integration tests — AI-assisted learning demo |
+| [Ops Data Pipeline](https://github.com/YerzhanZh/ops-data-pipeline) | Python data validation and reporting CLI, tests and optional AI commentary — AI-assisted learning demo |
+| [Marchetti War](https://github.com/YerzhanZh/marchetti-war) | Unreal Engine 5 / Blender academic game design case study — documentation and selected visuals |
+
+The two new engineering exercises are AI-assisted learning projects with runnable code, tests and interview notes. The Orb Edu repository contains the supplied web implementation; the original Unity project is separate.
+
+## Design and multimedia portfolio
+
+Academic case studies from Sapienza University of Rome. Each repository documents an existing project, rather than inventing missing source files or implying commercial delivery.
+
+| Project | Focus |
+| --- | --- |
+| [Freedom and Revelation](https://github.com/YerzhanZh/freedom-and-revelation) | Photography and visual storytelling |
+| [Dombyra](https://github.com/YerzhanZh/dombyra-visual-identity) | Typography and visual identity |
+| [Lia's Story](https://github.com/YerzhanZh/lias-story) | Animation and historical storytelling |
+| [Musei in Musica](https://github.com/YerzhanZh/musei-in-musica) | Cultural event communication |
+| [Arbitrum](https://github.com/YerzhanZh/arbitrum-visual-identity) | Historical academic identity study |
+| Which Side Do You Choose? (case study being prepared) | Film and 3D previsualization |
+| Plastic Ocean (case study being prepared) | Projection mapping and interactive installation |
+| Sculpting a Sustainable Future (case study being prepared) | Exhibition design concept |
+| Bullying Among Youth (case study being prepared) | Information design |
+| Samuryq (case study being prepared) | Illustration, visual identity and editorial design |
+
+Earlier coursework: [Java team project](https://github.com/YerzhanZh/endtermprojectjava).
+
 ## Technical focus
 
 | Area | Tools and interests |
@@ -12,13 +42,6 @@ I build software and interactive experiences where engineering, design, and prac
 | Game development | Unity, C#, Unreal Engine, prototyping |
 | AI and automation | Workflow automation, LLM-assisted development |
 | Digital design | UX/UI, Figma, interactive media |
-
-## Selected work
-
-- **Orb Edu** — academic gamification project: an educational game prototype built in Unity / C# for WebGL, supported by user testing.
-- **[Java team project](https://github.com/YerzhanZh/endtermprojectjava)** — university coursework and early Java programming experience.
-
-I’m currently expanding this portfolio with documented, runnable projects and examples of my development process.
 
 ## What I’m looking for
 
