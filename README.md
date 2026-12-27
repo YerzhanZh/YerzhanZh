@@ -26,11 +26,11 @@ Academic case studies from Sapienza University of Rome. Each repository document
 | [Lia's Story](https://github.com/YerzhanZh/lias-story) | Animation and historical storytelling |
 | [Musei in Musica](https://github.com/YerzhanZh/musei-in-musica) | Cultural event communication |
 | [Arbitrum](https://github.com/YerzhanZh/arbitrum-visual-identity) | Historical academic identity study |
-| Which Side Do You Choose? (case study being prepared) | Film and 3D previsualization |
-| Plastic Ocean (case study being prepared) | Projection mapping and interactive installation |
-| Sculpting a Sustainable Future (case study being prepared) | Exhibition design concept |
-| Bullying Among Youth (case study being prepared) | Information design |
-| Samuryq (case study being prepared) | Illustration, visual identity and editorial design |
+| [Which Side Do You Choose?](https://github.com/YerzhanZh/which-side-do-you-choose) | Film and 3D previsualization |
+| [Plastic Ocean](https://github.com/YerzhanZh/plastic-ocean) | Projection mapping and interactive installation |
+| [Sculpting a Sustainable Future](https://github.com/YerzhanZh/sculpting-sustainable-future) | Exhibition design concept |
+| [Bullying Among Youth](https://github.com/YerzhanZh/bullying-among-youth) | Information design |
+| [Samuryq](https://github.com/YerzhanZh/samuryq-visual-identity) | Illustration, visual identity and editorial design |
 
 Earlier coursework: [Java team project](https://github.com/YerzhanZh/endtermprojectjava).
 
